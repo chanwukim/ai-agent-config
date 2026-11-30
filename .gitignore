@@ -1,0 +1,17 @@
+# 환경 변수
+.env*
+
+# 임시 작업
+.tmp/
+
+# 에이전트 개인 설정
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 편집기 임시 파일
+*.swp
+*.swo
+
+# 개별 프로젝트는 각자의 저장소로 관리
+projects/*
+!projects/.gitkeep
