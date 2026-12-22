@@ -16,4 +16,4 @@
 
 ## 완료
 
-등록된 작업이 없습니다.
+- [CFG-001 프롬프트 감사 참고 사항 반영](done/CFG-001-prompt-audit-fixes/README.md)
